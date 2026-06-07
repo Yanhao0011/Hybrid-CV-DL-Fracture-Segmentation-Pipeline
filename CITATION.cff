@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: >-
+  Hybrid CV + DL Fracture Segmentation Pipeline for
+  Post-Failure Rock-Specimen Surfaces
+message: >-
+  If you use this software, please cite both the software itself
+  and the accompanying paper.
+type: software
+authors:
+  - given-names: Yanhao
+    family-names: Ning
+    email: yanhaoning0011@gmail.com
+repository-code: 'https://github.com/<your-org>/<this-repo>'
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - given-names: Yanhao
+      family-names: Ning
+  title: >-
+    Hybrid computer-vision and deep-learning fracture segmentation
+    under a small annotation budget, with application to the
+    slenderness-dependent failure of limestone cylinders
+  year: 2026
+  journal: '[journal placeholder]'

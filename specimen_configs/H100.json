@@ -1,0 +1,13 @@
+{
+  "specimen_id": "H100",
+  "input_subdir": "../breakfigure/DCC-100mm-4",
+  "output_subdir": "../breakfigure_analysis/H100",
+  "view_config_path": "paper5_default_view_config.json",
+  "image_order": ["IMG_20260225_162457.jpg", "IMG_20260225_162501.jpg", "IMG_20260225_162503.jpg", "IMG_20260225_162506.jpg"],
+  "view_names": ["H100_view_01", "H100_view_02", "H100_view_03", "H100_view_04"],
+  "view_angle_ranges": [[0, 90], [90, 180], [180, 270], [270, 360]],
+  "specimen_height_mm": 100.0,
+  "specimen_diameter_mm": 50.0,
+  "unwrap_pixels_per_mm": 10,
+  "_doc": "paper5 slenderness ratio study, H/D=2.0 (ISRM standard). Photos 2026-02-25 16:24."
+}
